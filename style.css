@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+main{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.sec-form{
+    
+    padding: 2rem;
+    border: 1px solid black;
+    font-size: 1.5rem;
+}
+
+.sec-form > hr{
+    margin: 1rem auto;
+}
+
+#formConsultaCep{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.group-form{
+    display: flex;
+    flex-direction: column;
+    
+    gap: 0.5rem;
+}
+.group-form > input{
+    font-size: 1rem;
+    line-height: 1.2rem;
+    
+}
+.group-form > label{
+    font-size: 1rem;
+    font-weight: bold;
+}
+button[type="submit"]{
+    width: 50%;
+    align-self: center;
+    font-size: 1rem;
+    padding: 1rem;
+}
+

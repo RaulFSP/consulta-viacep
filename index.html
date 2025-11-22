@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Consulta CEP</title>
+</head>
+
+<body >
+    <main>
+        <section class="sec-form">
+            <h1>Pesquisar Endereço</h1>
+            <hr>
+            <form action="" id="formConsultaCep" method="post">
+                <div class="group-form">
+
+                    <label for="campoCep">CEP</label>
+                    <input type="text" name="cep" id="campoCep" minlength="8" maxlength="9">
+                </div>
+
+                <div class="group-form">
+                    <label for="campoLogradouro">Logradouro</label>
+                    <input type="text" name="campoLogradouro" id="campoLogradouro">
+                </div>
+
+                <div class="group-form">
+                    <label for="campoComplemento">Complemento</label>
+                    <input type="text" name="campoComplemento" id="campoComplemento">
+                </div>
+
+                <div class="group-form">
+                    <label for="campoBairro">Bairro</label>
+                    <input type="text" name="campoBairro" id="campoBairro">
+                </div>
+
+                <div class="group-form">
+                    <label for="campoUf">UF</label>
+                    <input type="text" name="campoUf" id="campoUf">
+                </div>
+
+                <div class="group-form">
+                    <label for="campoRegiao">Regiao</label>
+                    <input type="text" name="campoRegiao" id="campoRegiao">
+                </div>
+
+                <button type="submit">Pesquisar</button>
+            </form>
+        </section>
+    </main>
+    <script src="index.js"></script>
+</body>
+
+</html>
